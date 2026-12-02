@@ -1,0 +1,144 @@
+@media (max-width:750px) {
+    .img {
+        width: 62px;
+        height: 57px;
+    }
+
+    .a-img {
+        display: block;
+    }
+
+    .heading {
+        font-size: 39px;
+    }
+
+    .about-li {
+        margin-top: 2px;
+    }
+
+    .about-img {
+        height: 39vh;
+        width: 98vw;
+    }
+
+    .product-h1 {
+        font-size: 24px;
+    }
+
+    .subtract {
+        width: 32px;
+        height: 42px;
+    }
+
+    .plus {
+        width: 32px;
+        height: 42px;
+    }
+
+    .card {
+        width: 182px;
+        height: 217px;
+    }
+
+    .btn {
+        padding: 4px 32px;
+    }
+}
+
+@media (max-width:1048px) {
+    .hum-burgar {
+        display: block;
+    }
+
+
+    .ul {
+        display: none;
+        flex-direction:column ;
+        width: 130px;
+        height: 130px;
+        background-color: rgba(0, 0, 0, 0.801);
+        position: absolute;
+        top: 64px;
+        right: 0px;
+        border-radius: 10px;
+    }
+.ul.flex{
+    display: flex;
+}
+
+}
+
+
+
+
+
+@media (max-width:500px) {
+    .about-h1 {
+
+        margin-bottom: 9px;
+    }
+
+    .text {
+        font-size: 16px;
+    }
+
+    .input-search {
+        width: 32vw;
+        height: 27px;
+    }
+
+    .card {
+        margin-left: 2px;
+    }
+    .submitt-search {
+        font-size: 11px;
+        margin-left: 2px;
+    }
+
+    .heading {
+        font-size: 35px;
+    }
+
+    .img {
+        width: 55px;
+        height: 51px;
+    }
+
+    .h2 {
+        font-size: 33px;
+    }
+
+    .hum-burgar {
+        font-size: 11px;
+        padding: 6px;
+    }
+
+    .heading {
+        font-size: 33px;
+        padding: 2px;
+    }
+}
+
+@media (max-width:400px) {
+    .about-h1 {
+        margin-bottom: 13px;
+    }
+    .open-counter{
+        border-radius: 9px;
+        font-size: 17px;
+      height: 30px;
+        width: 98px;
+    }
+.product{
+    display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(181px,1fr));
+}
+    .about-img {
+        height: 34vh;
+        width: 96vw;
+    }
+
+    .footer-p {
+        font-size: 17px;
+    }
+}

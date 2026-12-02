@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsiveness1.css">
+
+</head>
+
+<body>
+
+    <div class="counter-page">
+        <div class="flex-item">
+            <h1 class="calculate-h1">The calculation</h1>
+            <button class=" total">Total Price</button>
+            <span class=" total-price">0$</span>
+            <div class="clear-item">
+                <a href="index.html"><button class="back-page btn">Back to page</button></a>
+
+                <button class="clear-btn btn">Clear item</button>
+            </div>
+        </div>
+        <div class="count-now">
+
+        </div>
+    </div>
+    <script>
+
+        const countnowdiv = document.querySelector(".count-now");
+        let savedata = JSON.parse(localStorage.getItem("countkey")) || [];
+
+        if (savedata.length === 0) {
+            countnowdiv.innerHTML = "kuch bhi nahi ha"
+        }
+        else {
+            savedata.forEach(e => {
+                countnowdiv.innerHTML += e;
+            });
+        }
+        const backpage = document.querySelector(".back-page");
+        backpage.addEventListener("click", () => {
+            countnowdiv.innerHTML = "";
+        })
+        const clear = document.querySelector(".clear-item");
+        clear.addEventListener("click", () => {
+            localStorage.removeItem("countkey")
+            countnowdiv.innerHTML = " "
+        })
+        const total = document.querySelector(".total");
+        const totalprice = document.querySelector(".total-price");
+        total.addEventListener("click", () => {
+            const prices = document.querySelectorAll(".price")
+            console.log(prices)
+            let String = 0;
+            prices.forEach((e) => {
+                const safprice = e.innerHTML.replace("$", "").trim();
+                String = String + Number(safprice);
+                totalprice.innerHTML = `${String}$`;
+            })
+        })
+    </script>
+</body>
+
+</html>

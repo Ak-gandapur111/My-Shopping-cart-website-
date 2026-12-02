@@ -1,0 +1,55 @@
+@media (max-width:850px) {
+    .total-price {
+        width: 42px;
+        height: 25px;
+    }
+
+    body {
+        background-color: #d8d1d1;
+    }
+
+    .total {
+        padding: 6px 0px;
+        font-size: 13px;
+        width: 74px;
+        height: 29px;
+        margin-top: 17px;
+    }
+
+    .count-now img {
+        width: 176px;
+        height: 170px;
+    }
+
+    .btn {
+        padding: 6px 3px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width:562px) {
+    .calculate-h1 {
+        margin-top: 18px;
+        font-size: 23px;
+    }
+
+    .clear-item {
+        padding: 1rem 0rem;
+    }
+
+}
+
+@media (max-width:470px) {
+    .btn {
+        font-size: 11px;
+    }
+
+    .calculate-h1 {
+        display: none;
+    }
+
+    .count-now img {
+        width: 152px;
+        height: 139px;
+    }
+}
